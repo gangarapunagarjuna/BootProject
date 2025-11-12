@@ -1,0 +1,19 @@
+org:
+  dell:
+    company:
+      addrs: Bangalore
+      id: 641115
+      name: DELL
+      size: 330000
+    ename: Nagarjuna
+    eno: 2599482
+    favColors: green,blue,yellow
+    idDetails:
+      aadharId: 2541658751
+      passport: LK582151
+      voterId: V8451515
+    nick-names: nag,naga,nani
+    phone-numbers: 99999999,5555555,8888888,3333333
+spring:
+  application:
+    name: BootProj1-File
